@@ -1,0 +1,5 @@
+experience,parametre,valeur,succes,K_min_valide,K_moyen,generations_moyennes,temps_moyen
+operateurs,selection+croisement,tournoi+un_point,10,10,10,12.1,0.1026780799991684
+operateurs,selection+croisement,tournoi+uniforme,10,10,10,11.6,0.10942198000047938
+operateurs,selection+croisement,roulette+un_point,10,10,10,11.9,0.10677152999924147
+operateurs,selection+croisement,roulette+uniforme,10,10,10,19.9,0.1911979299999075

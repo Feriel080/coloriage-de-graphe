@@ -1,0 +1,5 @@
+experience,parametre,valeur,succes,K_min_valide,K_moyen,generations_moyennes,temps_moyen
+N,N,20,10,10,10,15.3,0.028061999999772526
+N,N,50,10,10,10,11.3,0.059319279998453565
+N,N,100,10,10,10,11.6,0.11061801000032574
+N,N,200,10,10,10,13.1,0.24563515999907395

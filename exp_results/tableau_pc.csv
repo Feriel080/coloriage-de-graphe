@@ -1,0 +1,4 @@
+experience,parametre,valeur,succes,K_min_valide,K_moyen,generations_moyennes,temps_moyen
+pc,pc,0.6,10,10,10,11.4,0.10148945000182721
+pc,pc,0.8,10,10,10,11.6,0.10272000999975717
+pc,pc,0.95,10,10,10,12.9,0.11157837999926415
