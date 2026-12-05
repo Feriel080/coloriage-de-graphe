@@ -14,3 +14,11 @@ class Graphe:
     def __getitem__(self, sommet):
         """Retourne les voisins du sommet."""
         return self.adjacence[sommet]
+
+    def obtenir_aretes(self) -> List[tuple]:
+        """Construit la liste des aretes uniques depuis l'adjacence."""
+        aretes = set()
+        for sommet, voisins in self.adjacence.items():
+            for voisin in voisins:
+                aretes.add(tuple(sorted((sommet, voisin), key=str)))
+        return list(aretes)
