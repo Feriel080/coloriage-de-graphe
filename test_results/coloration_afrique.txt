@@ -1,0 +1,53 @@
+Algerie -> couleur 4
+Angola -> couleur 5
+Benin -> couleur 7
+Botswana -> couleur 9
+Burkina Faso -> couleur 9
+Burundi -> couleur 1
+Cameroun -> couleur 3
+Cap-Vert -> couleur 6
+Centrafrique -> couleur 6
+Comores -> couleur 2
+Congo -> couleur 1
+Cote d'Ivoire -> couleur 0
+Djibouti -> couleur 3
+Egypte -> couleur 8
+Erythree -> couleur 1
+Eswatini -> couleur 6
+Ethiopie -> couleur 2
+Gabon -> couleur 9
+Gambie -> couleur 1
+Ghana -> couleur 2
+Guinee -> couleur 7
+Guinee-Bissau -> couleur 9
+Guinee equatoriale -> couleur 4
+Kenya -> couleur 7
+Lesotho -> couleur 8
+Liberia -> couleur 8
+Libye -> couleur 1
+Madagascar -> couleur 1
+Malawi -> couleur 7
+Mali -> couleur 2
+Maroc -> couleur 9
+Mauritanie -> couleur 8
+Mozambique -> couleur 0
+Namibie -> couleur 6
+Niger -> couleur 8
+Nigeria -> couleur 6
+Ouganda -> couleur 5
+RD Congo -> couleur 0
+Rwanda -> couleur 8
+Sao Tome-et-Principe -> couleur 6
+Senegal -> couleur 3
+Sierra Leone -> couleur 9
+Somalie -> couleur 6
+Soudan -> couleur 5
+Soudan du Sud -> couleur 9
+Tanzanie -> couleur 9
+Tchad -> couleur 7
+Togo -> couleur 6
+Tunisie -> couleur 2
+Zambie -> couleur 4
+Zimbabwe -> couleur 7
+Afrique du Sud -> couleur 3
+Sahara occidental -> couleur 1

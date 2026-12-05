@@ -216,24 +216,26 @@ class GA:
             print(f"{pays} -> couleur {couleur}")
         return coloration
 
-    def dessiner_coloration(self, C):
+    def dessiner_coloration(self, C, titre="Coloration de la carte de l'Afrique", filename = "coloration_afrique.png"):
         graphe_visuel = nx.Graph()
         sommets = list(self.G.adjacence)
         graphe_visuel.add_nodes_from(sommets)
         graphe_visuel.add_edges_from(self.G.obtenir_aretes())
 
         positions = nx.spring_layout(graphe_visuel, seed=42)
+        
+        plt.figure(figsize=(10, 5))
         nx.draw(
             graphe_visuel,
             positions,
             with_labels=True,
             node_color=list(C),
             cmap=plt.cm.tab20,
-            node_size=500,
+            node_size=200,
             font_size=6,
         )
-        plt.title("Coloration de la carte de l'Afrique")
-        plt.savefig("coloration_afrique.png", dpi=300)
+        plt.title(titre)
+        plt.savefig(filename, dpi=300)
         plt.close()
 
     def tracer_convergence(self, historique):
